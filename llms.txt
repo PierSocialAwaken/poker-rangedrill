@@ -1,0 +1,55 @@
+# Rangedrill
+
+> Rangedrill is a free, open-source preflop range trainer for Windows, macOS and Linux that quizzes you on real spots and shows the full 13×13 range after every answer.
+
+Rangedrill is a desktop quiz for preflop poker ranges. It deals a spot ("CO opens to 2.5bb, you are on the button with A5s"), the player answers Fold, Call or Raise with one key, and the app shows the full 13×13 range chart for that spot with the hand marked. Streaks, a daily goal of about ten minutes, mastery per seat and six levels (one per 6-max seat) keep the practice going.
+
+Rangedrill is a study tool for between sessions. It uses no poker-room data, does not read hand histories, a poker client or the screen, and gives no advice during a hand. Its study lock closes drills and charts while a poker client is running.
+
+## Key facts
+
+- Price: free, no ads, no account, no paid tier
+- License: MIT
+- Platforms: Windows 10 / 11 (x64), macOS 12+ (Apple Silicon and Intel), Linux x64 (AppImage and .deb)
+- Version: 1.0.0 (2026-11-27)
+- Offline/privacy: progress and charts in one local SQLite file, no telemetry; the only network request is a daily update check that can be switched off
+- Built with: Tauri 2, Rust, SQLite, TypeScript
+- Packs: Cash 6-max 100bb (36 charts, 6,084 hand decisions), MTT 40bb (26 charts), your own charts
+- Ranges: simplified study charts with one action per hand, based on solver solutions and rounded; not exact GTO
+- Poker rooms, at the time of writing (late 2026): looking at range charts during a real-money hand counts as real-time assistance on most rooms; GGPoker, CoinPoker and WPT Global ban third-party tools beside the client; PokerStars permits only tools on its published list. Drill between sessions, not during them
+- Audience: adults (18+); for study and for use where poker is legal
+- Not affiliated with PokerStars, GGPoker or any poker room, or with GTO Wizard or Preflop+
+
+## Features
+
+- Spot quiz with Fold / Call / Raise on F, C and R, then the full 13×13 range chart
+- Four modes: open raise, facing an open, vs 3-bet, blind vs blind
+- Range browser; one key drills the chart on screen
+- Streak, accuracy, daily goal, mastery per seat, six levels
+- Smart mix of current-level and cleared spots
+- Retry list of missed spots
+- Import your own charts (standard notation, .csv, .json)
+- Study lock while a poker client runs
+
+## Common questions
+
+- Is Rangedrill free? — Yes. It is free and open source under the MIT licence, with no account and no advertising.
+- What is a preflop trainer? — A quiz that deals poker hands before the flop and asks what to do; Rangedrill compares your answer with a range chart and shows the whole chart.
+- Are the ranges GTO? — Not exactly. The bundled packs are simplified study charts rounded to one action per hand so they can be memorised.
+- Can I use Rangedrill while I play online poker? — No. Using range charts during a real-money hand counts as real-time assistance on most rooms; Rangedrill is for study between sessions and locks itself while a poker client runs.
+- Does Rangedrill read my poker client or hand histories? — No. It uses no poker-room data.
+- Can I import my own preflop charts? — Yes, as pasted ranges in standard notation or as .csv / .json files.
+- How long does it take to learn preflop ranges? — About three months for the whole cash pack at ten minutes a day.
+- Does it cover tournament ranges? — One stack depth: the MTT 40bb pack.
+- Is there a phone version? — No. It is a desktop app for Windows, macOS and Linux.
+
+## Links
+
+- [README](https://github.com/PierSocialAwaken/poker-rangedrill#readme): the manual, levels, game modes, packs, fair play and FAQ
+- [Download](https://github.com/PierSocialAwaken/poker-rangedrill/releases/latest): Windows installer and portable zip, macOS universal DMG, Linux AppImage and .deb, SHA256SUMS.txt
+- [Design notes](https://github.com/PierSocialAwaken/poker-rangedrill/blob/main/design/DESIGN.md): palette, screens and the list of things to verify before publishing
+- [README en español](https://github.com/PierSocialAwaken/poker-rangedrill/blob/main/README.es.md): Spanish version of the README
+- [README بالعربية](https://github.com/PierSocialAwaken/poker-rangedrill/blob/main/README.ar.md): Arabic (right-to-left) version of the README
+- [README हिन्दी में](https://github.com/PierSocialAwaken/poker-rangedrill/blob/main/README.hi.md): Hindi version of the README
+- [README 简体中文版](https://github.com/PierSocialAwaken/poker-rangedrill/blob/main/README.zh-CN.md): Simplified Chinese version of the README
+- [README ภาษาไทย](https://github.com/PierSocialAwaken/poker-rangedrill/blob/main/README.th.md): Thai version of the README
