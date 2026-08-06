@@ -1,0 +1,27 @@
+name: Feature request
+description: Suggest a feature, mode or pack for Rangedrill
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      placeholder: "I play 9-max live games and want a full-ring pack…"
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: How should it work? For a new pack, give the game, stack depth, sizes and a source for the charts.
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Checks
+      options:
+        - label: I searched existing issues and Discussions
+          required: true
+        - label: The idea keeps all data on the user's computer
+          required: true
+        - label: The idea adds no help during a real-money hand and does not read a poker client
+          required: true

@@ -1,0 +1,48 @@
+name: Bug report
+description: Something is not working in Rangedrill
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Please search [existing issues](https://github.com/PierSocialAwaken/poker-rangedrill/issues) first.
+        For a chart you think is wrong, use the "Chart correction" area and add your source.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Steps to reproduce, what you expected and what you got.
+      placeholder: "1. Cash 6-max pack, Facing an open  2. CO opens, BTN with A5s  3. Answered 3-bet, marked wrong, but the grid shows A5s as 3-bet"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options: [Drill / quiz, Range browser, Progress / levels, Packs / imported charts, Retry list, Study lock, Chart correction, Settings, Installer / updates, Other]
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options: [Windows 11, Windows 10, macOS (Apple Silicon), macOS (Intel), Linux]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Rangedrill version
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: spot
+    attributes:
+      label: Pack, mode, seat and hand
+      placeholder: "Cash 6-max, Facing an open, BTN vs CO, A5s"
+  - type: textarea
+    id: logs
+    attributes:
+      label: Log / chart file excerpt
+      render: shell

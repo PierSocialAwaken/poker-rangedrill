@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Rangedrill logo">
+  <title>Rangedrill</title>
+  <rect width="512" height="512" rx="177" fill="#7c83ff"/>
+  <rect x="108" y="108" width="118" height="118" rx="39" fill="#0b0b24"/>
+  <rect x="300.75" y="122.75" width="88.5" height="88.5" rx="24.5" fill="none" stroke="#0b0b24" stroke-width="29.5"/>
+  <rect x="108" y="286" width="118" height="118" rx="39" fill="#0b0b24"/>
+  <rect x="286" y="286" width="118" height="118" rx="39" fill="#0b0b24"/>
+</svg>

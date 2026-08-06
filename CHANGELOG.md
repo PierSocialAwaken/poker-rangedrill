@@ -1,0 +1,25 @@
+# Changelog
+
+All notable changes to Rangedrill are documented here.
+The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
+
+## [Unreleased]
+
+## [1.0.0] - 2026-11-27
+
+### Added
+- Drill screen: a dealt preflop spot, two four-colour hole cards and Fold / Call / Raise answers on F, C and R, then the full 13×13 range chart with your hand marked.
+- Four game modes: open raise, facing an open, vs 3-bet, blind vs blind.
+- Cash 6-max 100bb pack: 36 simplified study charts (6,084 hand decisions).
+- MTT 40bb pack: 26 charts for an 8-max table with a big blind ante.
+- Your own charts from pasted ranges in standard notation, .csv or .json.
+- Range browser with a one-key drill of the chart on screen.
+- Streak, accuracy, daily goal (100 spots by default), mastery per seat and six levels, one per seat.
+- Smart mix: most spots from your current level, the rest from cleared seats.
+- Retry list: every miss is kept until you get it right twice in a row.
+- Study lock, on by default: drills and charts close while a poker client is running.
+- Works offline; progress and charts in one local SQLite file; no telemetry.
+- Windows installer and portable zip, macOS universal DMG, Linux AppImage and .deb.
+
+[Unreleased]: https://github.com/PierSocialAwaken/poker-rangedrill/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/PierSocialAwaken/poker-rangedrill/releases/tag/v1.0.0

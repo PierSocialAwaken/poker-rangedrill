@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Community chat — quick help
+    url: https://github.com/DISCORD_INVITE
+    about: Fastest way to get help with packs, imported charts and progress.
+  - name: Ideas and votes
+    url: https://github.com/PierSocialAwaken/poker-rangedrill/discussions/categories/ideas
+    about: Suggest and upvote features and new packs.
+  - name: Security vulnerability
+    url: https://github.com/PierSocialAwaken/poker-rangedrill/security/advisories/new
+    about: Please report security issues privately.
