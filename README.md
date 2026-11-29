@@ -14,7 +14,6 @@ A study tool: no account, no poker-room data, nothing running at your tables.
 
 <p>
 <a href="https://github.com/PierSocialAwaken/poker-rangedrill/releases/latest"><img src="https://img.shields.io/github/v/release/PierSocialAwaken/poker-rangedrill?style=flat-square&labelColor=131220&color=7c83ff&label=release" alt="Latest release of Rangedrill"></a>
-<a href="https://github.com/PierSocialAwaken/poker-rangedrill/releases"><img src="https://img.shields.io/github/downloads/PierSocialAwaken/poker-rangedrill/total?style=flat-square&labelColor=131220&color=34324d&label=downloads" alt="Rangedrill total downloads"></a>
 <a href="https://github.com/PierSocialAwaken/poker-rangedrill/stargazers"><img src="https://img.shields.io/github/stars/PierSocialAwaken/poker-rangedrill?style=flat-square&labelColor=131220&color=34324d" alt="Rangedrill GitHub stars"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-34324d?style=flat-square&labelColor=131220" alt="MIT licence"></a>
 <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-34324d?style=flat-square&labelColor=131220" alt="Windows, macOS and Linux">

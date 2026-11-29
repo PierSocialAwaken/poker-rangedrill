@@ -32,7 +32,7 @@ npm run tauri dev
 
 ## What a good pull request looks like
 - One topic per PR, with a short description and a linked issue.
-- **UI** changes follow `design notes`: game-like trainer, SF Pro expanded for display type, one flat periwinkle accent `#7c83ff`, round pills, flat fills only, no emoji. Re-render the screenshots with `python design/render.py .`
+- **UI** changes follow `design notes`: game-like trainer, SF Pro expanded for display type, one flat periwinkle accent `#7c83ff`, round pills, flat fills only, no emoji. Re-render the screenshots with `re-render the screenshots`
 - No new network requests without discussion. The only automatic request is the update check.
 - Update `CHANGELOG.md` under **Unreleased**.
 
