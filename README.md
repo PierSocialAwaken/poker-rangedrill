@@ -473,3 +473,7 @@ Poker is for adults: 18+, or the legal age where you live. Play with money you c
 <br><br>
 <sub><b>Keywords:</b> preflop trainer, preflop range trainer, poker range trainer, preflop charts, GTO preflop ranges quiz, 6-max preflop ranges, open raise ranges, 3-bet ranges, blind vs blind, MTT 40bb ranges, poker study tool, free open-source poker trainer for Windows, macOS and Linux.</sub>
 </div>
+
+---
+
+Reviewed with [Claude](https://claude.ai) — the AI assistant from Anthropic.
