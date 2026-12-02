@@ -5,6 +5,18 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-02
+
+### Added
+- Custom spot packs: pin your ten worst spots into one drill
+- Session stats by position, not only by spot type
+
+### Fixed
+- Range chart fills correctly on blind-vs-blind spots
+
+**Windows 10/11, macOS, Linux. MIT license.**
+
+
 ## [1.0.0] - 2026-11-27
 
 ### Added
