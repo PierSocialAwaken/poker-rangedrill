@@ -5,6 +5,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ## [Unreleased]
 
+## 1.1.2 — 06 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Range grid keeps custom cell colors after a drill
+- Drill history lists missed hands first
+
 ## 1.1.1 — 05 December 2026
 
 A maintenance release.
