@@ -5,6 +5,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ## [Unreleased]
 
+## 1.1.4 — 09 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Range grid keeps colors when switching drill modes
+- Timer runs correctly on window focus loss
+
 ## 1.1.3 — 07 December 2026
 
 A maintenance release.
