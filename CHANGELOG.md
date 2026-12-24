@@ -5,6 +5,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ## [Unreleased]
 
+## 1.1.9 — 24 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Range grid keeps colors across modes
+- Timer runs on focus loss
+
 ## 1.1.8 — 22 December 2026
 
 A maintenance release.
