@@ -21,9 +21,9 @@ A study tool: no account, no poker-room data, nothing running at your tables.
 </p>
 
 <p>
-<a href="https://github.com/PierSocialAwaken/poker-rangedrill/releases/latest/download/poker-rangedrill-portable-1.1.11.exe"><img src="https://img.shields.io/badge/Download-Windows-7c83ff?style=for-the-badge&labelColor=131220&logo=windows&logoColor=eeecf8" alt="Download Rangedrill preflop trainer for Windows" height="38"></a>
-<a href="https://github.com/PierSocialAwaken/poker-rangedrill/releases/latest/download/poker-rangedrill-portable-1.1.11.exe"><img src="https://img.shields.io/badge/Download-macOS-7c83ff?style=for-the-badge&labelColor=131220&logo=apple&logoColor=eeecf8" alt="Download Rangedrill preflop trainer for macOS" height="38"></a>
-<a href="https://github.com/PierSocialAwaken/poker-rangedrill/releases/latest/download/poker-rangedrill-portable-1.1.11.exe"><img src="https://img.shields.io/badge/Download-Linux-7c83ff?style=for-the-badge&labelColor=131220&logo=linux&logoColor=eeecf8" alt="Download Rangedrill preflop trainer for Linux" height="38"></a>
+<a href="https://github.com/PierSocialAwaken/poker-rangedrill/releases/latest/download/poker-rangedrill-portable-1.1.12.exe"><img src="https://img.shields.io/badge/Download-Windows-7c83ff?style=for-the-badge&labelColor=131220&logo=windows&logoColor=eeecf8" alt="Download Rangedrill preflop trainer for Windows" height="38"></a>
+<a href="https://github.com/PierSocialAwaken/poker-rangedrill/releases/latest/download/poker-rangedrill-portable-1.1.12.exe"><img src="https://img.shields.io/badge/Download-macOS-7c83ff?style=for-the-badge&labelColor=131220&logo=apple&logoColor=eeecf8" alt="Download Rangedrill preflop trainer for macOS" height="38"></a>
+<a href="https://github.com/PierSocialAwaken/poker-rangedrill/releases/latest/download/poker-rangedrill-portable-1.1.12.exe"><img src="https://img.shields.io/badge/Download-Linux-7c83ff?style=for-the-badge&labelColor=131220&logo=linux&logoColor=eeecf8" alt="Download Rangedrill preflop trainer for Linux" height="38"></a>
 </p>
 
 <p>
@@ -100,9 +100,9 @@ That is the whole game. Play it ten minutes a day and the charts stop being char
 
 | System | Download | Install |
 |---|---|---|
-| **Windows 10 / 11** (x64) | [Rangedrill-Setup-1.0.0-x64.exe](https://github.com/PierSocialAwaken/poker-rangedrill/releases/latest/download/poker-rangedrill-portable-1.1.11.exe) · [portable .zip](https://github.com/PierSocialAwaken/poker-rangedrill/releases/latest/download/poker-rangedrill-portable-1.1.11.exe) | Run the installer, or unzip the portable build anywhere |
-| **macOS 12+** (Apple Silicon and Intel) | [Rangedrill-1.0.0-universal.dmg](https://github.com/PierSocialAwaken/poker-rangedrill/releases/latest/download/poker-rangedrill-portable-1.1.11.exe) | Open the .dmg and drag Rangedrill to Applications |
-| **Linux** (x64) | [Rangedrill-1.0.0-x86_64.AppImage](https://github.com/PierSocialAwaken/poker-rangedrill/releases/latest/download/poker-rangedrill-portable-1.1.11.exe) · [.deb](https://github.com/PierSocialAwaken/poker-rangedrill/releases/latest/download/poker-rangedrill-portable-1.1.11.exe) | `chmod +x` the AppImage and run it, or `sudo apt install ./rangedrill_1.0.0_amd64.deb` |
+| **Windows 10 / 11** (x64) | [Rangedrill-Setup-1.0.0-x64.exe](https://github.com/PierSocialAwaken/poker-rangedrill/releases/latest/download/poker-rangedrill-portable-1.1.12.exe) · [portable .zip](https://github.com/PierSocialAwaken/poker-rangedrill/releases/latest/download/poker-rangedrill-portable-1.1.12.exe) | Run the installer, or unzip the portable build anywhere |
+| **macOS 12+** (Apple Silicon and Intel) | [Rangedrill-1.0.0-universal.dmg](https://github.com/PierSocialAwaken/poker-rangedrill/releases/latest/download/poker-rangedrill-portable-1.1.12.exe) | Open the .dmg and drag Rangedrill to Applications |
+| **Linux** (x64) | [Rangedrill-1.0.0-x86_64.AppImage](https://github.com/PierSocialAwaken/poker-rangedrill/releases/latest/download/poker-rangedrill-portable-1.1.12.exe) · [.deb](https://github.com/PierSocialAwaken/poker-rangedrill/releases/latest/download/poker-rangedrill-portable-1.1.12.exe) | `chmod +x` the AppImage and run it, or `sudo apt install ./rangedrill_1.0.0_amd64.deb` |
 
 Checksums are in `SHA256SUMS.txt` on the [releases page](https://github.com/PierSocialAwaken/poker-rangedrill/releases/latest).
 
