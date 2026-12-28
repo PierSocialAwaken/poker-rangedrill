@@ -143,3 +143,14 @@ A maintenance release.
 
 [Unreleased]: https://github.com/PierSocialAwaken/poker-rangedrill/compare/v1.0.0...HEAD
 [1.0.0]: https://github.com/PierSocialAwaken/poker-rangedrill/releases/tag/v1.0.0
+
+
+## 1.1.14 — 28 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Range grid keeps colors across modes
+- Timer runs on focus loss
+
